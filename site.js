@@ -121,8 +121,8 @@ function uncertain(id){
 const errors={
  invalid:['Check the route, cargo description and email address.','Проверьте маршрут, описание груза и адрес почты.'],
  busy:['The form is busy. Please try again shortly.','Сервис занят. Попробуйте чуть позже.'],
- limited:['Too many requests. Please try later or email projects@scv.mu.','Слишком много запросов. Попробуйте позже или напишите на projects@scv.mu.'],
- unavailable:['The form is temporarily unavailable. Please email projects@scv.mu.','Форма временно недоступна. Напишите на projects@scv.mu.']
+ limited:['Too many requests. Please try later or email logistics@scv.mu.','Слишком много запросов. Попробуйте позже или напишите на logistics@scv.mu.'],
+ unavailable:['The form is temporarily unavailable. Please email logistics@scv.mu.','Форма временно недоступна. Напишите на logistics@scv.mu.']
 };
 async function request(id,data){
  const url=endpoint+(data?'':'?id='+id+'&t='+Date.now());
